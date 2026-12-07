@@ -1,0 +1,5 @@
+frames/
+audio.wav
+still-*.png
+__pycache__/
+*.pyc
